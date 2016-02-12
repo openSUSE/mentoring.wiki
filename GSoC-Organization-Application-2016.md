@@ -19,6 +19,7 @@ TODO: mehr mentoren!!! pro project min 2 mentors.
 - Tools: trello, irc, ml
 - best practices how to work together
 - planning weekly mentoring meeting?
+- we provide a full day of mentor training in individual sessions
 
 TODO: update mentoring page
 TODO: coordination between our mentors
