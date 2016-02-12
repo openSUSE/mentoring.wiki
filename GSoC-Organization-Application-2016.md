@@ -1,20 +1,8 @@
 # Organization Application
 ## Why does your org want to participate in Google Summer of Code?
+That all people, world wide have the freedom to run, copy, distribute, study, change and improve the software they use is the reason we have started openSUSE. For us as a Linux distribution that integrates, maintains and provides access to thousands of Open Source software projects a healthy, innovative and growing developer community is the key to our success. We believe that one of the most important tasks of our community is to bring in new hackers with new perspectives, backgrounds and ideas. And what better program exists to make this possible for students than GSoC?
 
-What is important:
-- Bring more people in open source
-- Want to give something back
-- new people bring new ideas, new views to our project
-- Important that software is free, open ..
-- For students it's very important to learn about open source to be qualified to work in professional IT 
-
-Why are we good for GSoC:
-- Diverse open source community 
-- many different areas (distribution - web development)
-- want to show how you can participate in an open source community
-- since 2005 we already showed that we can teach open source
-- reichweite in marketing, open source (conferences, blog etc)
-- world wide project
+openSUSE is a perfect fit for GSoC because we can offer a wide array of projects from many different areas of Open Source and because students will be mentored by very experienced Free Software hackers that are part of one of the biggest and diverse Open Source projects on this planet. We can offer to students well thought out structures, processes and infrastructure that reflect our experience with introducing people to Open Source since day one of our existence. Bringing in new people is simply in our genes. We would also like to advertise GSoC and the ideas that are at the heart of it, and that we believe so much in, to our whole community which not only consists of developers but also millions of users and some of the most influential businesses of our day and age.
 
 ## How many potential mentors have agreed to mentor this year?
 Mentors: Cornelius, Ancor, Imobach, Josef, Artem, Stella, Henne, Christian
