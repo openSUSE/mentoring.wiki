@@ -64,6 +64,10 @@ No
 ## What year was your project started? 
 2005
 
+## Anything else we should know? (500 character)
+- Organized GSoC meetup at local university in Nuremberg
+- https://news.opensuse.org/2016/01/14/opensuse-expands-outreach-for-google-summer-of-code/
+
 # Organization Profile
 ## Website URL
 https://opensuse.org/
