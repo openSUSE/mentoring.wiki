@@ -1,36 +1,37 @@
 # Organization Application
-## Why does your org want to participate in Google Summer of Code?
+## Why does your org want to participate in Google Summer of Code? (1000 character)
 That all people world wide have the freedom to run, copy, distribute, study, change and improve the software they use are the reasons we have started openSUSE. For us, as a Linux distribution, that integrates, maintains and provides access to thousands of Open Source software projects, a healthy, innovative and growing developer community is the key to success. We believe that one of the most important of our tasks is to bring in new hackers with new perspectives, backgrounds and ideas into the community. And what better program exists to make this possible for students than GSoC?
 
 openSUSE is a perfect fit for GSoC because we can offer a wide array of projects from many different areas of Open Source and because students will be mentored by very experienced Free Software hackers that are part of one of the biggest and diverse Open Source projects on this planet. We can offer to students well thought out structures, processes and infrastructure that reflect our experience with **introducing people to Open Source since day one of our existence. Bringing in new people is simply in our genes. It is also one of our goals to advertise GSoC and the ideas that are at the heart of it which we believe so much in, to our whole community, which not only consists of developers but also millions of users and some of the most influential businesses of our day and age.**
 
-too long, only 100 character (bold text is too much)
+(1375 character)
 
 ## How many potential mentors have agreed to mentor this year?
-Mentors: Cornelius, Ancor, Imobach, Josef, Artem, Stella, Henne, Christian
+Mentors: Cornelius, Ancor, Imobach, Josef, Artem, Stella, Henne, Christian, Darix, Lars, Andre, Miquel
+(12 for 12 projects)
 
-Projects: 10
+## How will you keep mentors engaged with their students?  (1000 char)
+We set great value upon that all of our mentors are long time Open Source contributors in general and to openSUSE in particular. Furthermore, most of our mentors already participated in previous years in GSoC, either as student or as mentor. Thus, all of our mentors are familiar with working in an Open Source environment and the structure of GSoC.
 
-TODO: mehr mentoren!!! pro project min 2 mentors.
+Before GSoC starts officially, our Administration team will kick off a full day mentor training in which we will come together to discuss and share best practices in guidance, collaboration and how we will use tools to support us (like Trello, IRC, Mailinglists). To also share our experiences ongoing, we will organize mentor meetings on a regular basis and a final retrospective to evaluate our participation. This structure will provide training and help for our mentors and helps to improve our GSoC participation. In our mentoring guideline we described thoroughly what we expect from a good mentor: http://101.opensuse.org/mentor/
 
-## How will you keep mentors engaged with their students?
+(988 character)
+
+Ideas:
 - Most mentors are long time contributors
-- Most mentors are expierienced with working in open source 
+- Most mentors are experienced with working in open source 
 - Most mentors already participated in previous year in GSoC (either as Mentor or as Student)
-- our own conference, bring students and mentors together
+- we provide a full day of mentor training in individual sessions before GSoC starts
 - Tools: trello, irc, ml
 - best practices how to work together
-- planning weekly mentoring meeting?
-- we provide a full day of mentor training in individual sessions before GSoC starts
+- our own conference, brings students and mentors together
 - we'll organize a kick-off meeting to discuss what we expect/provide during the community bonding period
 - our organization provides ongoing training, help and conflict resolution for mentors/students
+- planning weekly mentoring meeting?
 - organizers will hold regular discussions with both mentors and mentees about their relationship
 - we'll organize a retrospective meeting with all participants to discuss what went well and what didn't 
 
-TODO: update mentoring page
-TODO: coordination between our mentors
-
-## How will you help your students stay on schedule to complete their projects?
+## How will you help your students stay on schedule to complete their projects? (1000 char)
 - We put the mentees needs first, not the mentors or organizations
 - We'll focus on building a relationship with the mentee through trust and respect
 - Mentors are encouraged to serve as role model for the mentee
@@ -42,7 +43,7 @@ TODO: coordination between our mentors
 - in person meetings at our own conference
 - equip their mentors with everything we can
 
-## How will you get your students involved in your community during GSoC?
+## How will you get your students involved in your community during GSoC?  (1000 char)
 - Writing blog articles
 - Reporting to our mailing list every week
 - full engaged community members with all rights etc...
