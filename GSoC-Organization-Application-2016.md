@@ -97,17 +97,14 @@ Linux, Operating System, Distributions, Web Development, Virtualization, Configu
 http://101.opensuse.org/gsoc/
 
 ## Short Description (180 characters)
-openSUSE is a community project to promote the use of Linux everywhere, focusing on the openSUSE distribution itself but also on tools like the Open Build Service, openQA or YaST.
+openSUSE is a Free Software project to promote the use of Linux everywhere. It's focus is distributing a Linux Operating System and developing the tools to be able to do that, like the Open Build Service, openQA or YaST.
 
 (174 characters)
 
 ## Long Description (2000 characters, markdown allowed)
-openSUSE is a community project to promote the use of Linux everywhere, focusing on the openSUSE distribution itself but also on tools like the Open Build Service, openQA or YaST. 
-With it's rolling release Tumbleweed and the hybrid Linux distribution Leap, which bridges a gap between matured packages and newer packages, openSUSE delivers two world class Linux distributions.
+The openSUSE project is a worldwide effort that promotes the use of Linux everywhere. openSUSE creates one of the world's best Linux distributions, working together in an open, transparent and friendly manner as part of the worldwide Free and Open Source Software community.
 
-The worldwide project is controlled by its community and relies on the contributions of individuals, working as testers, writers, translators, usability experts, artists and ambassadors or developers. The project embraces a wide variety of technology, people with different levels of expertise, speaking different languages and having different cultural backgrounds. We rely on contributions from the community and this is why we are working on extensive community development programs like Google Summer of Code or Rails Girls Summer of Code.
-
-Have a lot of fun...
+The project is controlled by its community and relies on the contributions of individuals, working as testers, writers, translators, usability experts, artists and ambassadors or developers. The project embraces a wide variety of technology, people with different levels of expertise, speaking different languages and having different cultural backgrounds.
 
 ## Application Instructions
 https://github.com/openSUSE/mentoring/blob/gh-pages/templates/gsoc.md
