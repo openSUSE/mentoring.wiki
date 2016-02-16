@@ -89,6 +89,7 @@ https://opensuse.org/
 openSUSE Linux - The makers' choice for sysadmins, developers and desktop users.
 
 ## Logo
+
 ## Primary Open Source License
 GNU General Public License (GPL)
 
@@ -104,26 +105,39 @@ Linux, Operating System, Distributions, Web Development, Virtualization, Configu
 ## Ideas List
 http://101.opensuse.org/gsoc/
 
-## Short Description
-TODO: copy from wiki
+## Short Description (180 characters)
+openSUSE is a community project to promote the use of Linux everywhere, focusing on the openSUSE distribution itself but also on tools like the Build Service, openQA or YaST.
 
-## Long Description
-TODO: copy from wiki
+(174 characters)
+
+## Long Description (2000 characters, markdown allowed)
+openSUSE is a community project to promote the use of Linux everywhere, focusing on the openSUSE distribution itself but also on tools like the Open Build Service, openQA or YaST. 
+With it's rolling release Tumbleweed and the hybrid Linux distribution Leap, which bridges a gap between matured packages and newer packages, openSUSE delivers two world class Linux distributions.
+
+The worldwide project is controlled by its community and relies on the contributions of individuals, working as testers, writers, translators, usability experts, artists and ambassadors or developers. The project embraces a wide variety of technology, people with different levels of expertise, speaking different languages and having different cultural backgrounds. We rely on contributions from the community and this is why we are working on extensive community development programs like Google Summer of Code or Rails Girls Summer of Code.
+
+Have a lot of fun...
 
 ## Application Instructions
-TODO: Link to our instructions
+https://github.com/openSUSE/mentoring/blob/gh-pages/templates/gsoc.md
 
 ## Proposal Tags
+Portus, YaST, OSEM, Jangouts, Machinery, Others
 
 ## IRC Channel
 \#opensuse-project @ freenode
+
 ## Mailing List
 opensuse-project@opensuse.org
+
 ## Email
 opensuse-project@opensuse.org
+
 ## Google+
++openSUSE
 
 ## Blog
 https://news.opensuse.org/
+
 ## Twitter
 @opensuse
