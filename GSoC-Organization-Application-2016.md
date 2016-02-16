@@ -50,7 +50,7 @@ Ideas:
 - follows from our project structure
 
 ## How will you keep students involved with your community after GSoC?  (1000 car)
-We already take the first step when selecting only students with an intention of a long term contribution to openSUSE. One of our most important point in our mentoring guideline is to build a relationship between the student and the mentor and always have a lot of fun. People join because of the technology but they stay because of the community, therefore we think a strong relationship is so important. 
+We already take the first step when selecting only students with an intention of a long term contribution to openSUSE. One of our most important point in our mentoring guideline is to build a relationship between the student and the mentor and always have a lot of fun. People join because of the technology but they stay because of the community, therefore we believe a strong relationship is so important. 
 
 To actively support the contribution after GSoC, we offer each student a proper follow up project. The follow up project aims that the students take over more and more responsibilities and realize that they're an important part of openSUSE. To lower the barrier of contributing to openSUSE for students, we started the openSUSE 101 program. On our portal (http://101.opensuse.org) we collect interesting projects and contact information to experienced mentors to help get in touch with new areas of openSUSE.
 
