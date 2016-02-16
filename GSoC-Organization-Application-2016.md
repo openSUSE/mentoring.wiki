@@ -7,8 +7,8 @@ openSUSE is a perfect fit for GSoC because we can offer a wide array of projects
 (1375 characters)
 
 ## How many potential mentors have agreed to mentor this year?
-Mentors: Cornelius, Ancor, Imobach, Josef, Artem, Stella, Henne, Christian, Darix, Lars, Andre, Miquel
-(12 for 12 projects)
+Mentors: Cornelius, Ancor, Imobach, Josef, Artem, Stella, Henne, Christian, Darix, Lars, Andre, Miquel, Flavio
+(13 for 12 projects)
 
 ## How will you keep mentors engaged with their students?  (1000 char)
 We set great value upon that all of our mentors are long time Open Source contributors in general and to openSUSE in particular. Furthermore, most of our mentors already participated in previous years in GSoC, either as student or as mentor. Thus, all of our mentors are familiar with working in an Open Source environment and the structure of GSoC.
