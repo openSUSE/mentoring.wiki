@@ -1,5 +1,5 @@
 # Organization Application
-## Why does your org want to participate in Google Summer of Code? (1000 character)
+## Why does your org want to participate in Google Summer of Code? (1000 char)
 That all people world wide have the freedom to run, copy, distribute, study, change and improve the software they use are the reasons we have started openSUSE. For us, as a Linux distribution, that integrates, maintains and provides access to thousands of Open Source software projects, a healthy, innovative and growing developer community is the key to success. We believe that one of the most important of our tasks is to bring in new hackers with new perspectives, backgrounds and ideas into the community. And what better program exists to make this possible for students than GSoC?
 
 openSUSE is a perfect fit for GSoC because we can offer a wide array of projects from many different areas of Open Source and because students will be mentored by very experienced Free Software hackers that are part of one of the biggest and diverse Open Source projects on this planet. We can offer to students well thought out structures, processes and infrastructure that reflect our experience with **introducing people to Open Source since day one of our existence. Bringing in new people is simply in our genes. It is also one of our goals to advertise GSoC and the ideas that are at the heart of it which we believe so much in, to our whole community, which not only consists of developers but also millions of users and some of the most influential businesses of our day and age.**
@@ -56,12 +56,12 @@ To promote the communication between other GSoC students, we will also organize 
 - follows from our project structure
 - openSUSE conference
 
-## How will you keep students involved with your community after GSoC?  (1000 car)
+## How will you keep students involved with your community after GSoC?  (1000 char)
 We already take the first step when selecting only students with an intention of a long term contribution to openSUSE. One of our most important point in our mentoring guideline is to build a relationship between the student and the mentor and always have a lot of fun. People join because of the technology but they stay because of the community, therefore we believe a strong relationship is so important. 
 
 To actively support the contribution after GSoC, we offer each student a proper follow up project. The follow up project aims that the students take over more and more responsibilities and realize that they're an important part of openSUSE. To lower the barrier of contributing to openSUSE for students, we started the openSUSE 101 program. On our portal (http://101.opensuse.org) we collect interesting projects and contact information to experienced mentors to help get in touch with new areas of openSUSE.
 
-(916 words)
+(916 chars)
 
 To get more contributors, openSUSE started 
 - before gsoc ends every student gets offered a follow up project
@@ -78,7 +78,7 @@ No
 ## What year was your project started? 
 2005
 
-## Anything else we should know? (500 character)
+## Anything else we should know? (500 char)
 We already had a local GSoC meetup at the University of Applied Science in Nuremberg where we had a lot of interesting conversations with students. A blog article about this event can be found here: https://news.opensuse.org/2016/01/14/opensuse-expands-outreach-for-google-summer-of-code/. Furthermore we will have our own Conference in summer in Nuremberg and we will encourage our students to attend. To help with financial needs, we have our Travel Support Program
 
 # Organization Profile
@@ -106,7 +106,7 @@ Linux, Operating System, Distributions, Web Development, Virtualization, Configu
 http://101.opensuse.org/gsoc/
 
 ## Short Description (180 characters)
-openSUSE is a community project to promote the use of Linux everywhere, focusing on the openSUSE distribution itself but also on tools like the Build Service, openQA or YaST.
+openSUSE is a community project to promote the use of Linux everywhere, focusing on the openSUSE distribution itself but also on tools like the Open Build Service, openQA or YaST.
 
 (174 characters)
 
