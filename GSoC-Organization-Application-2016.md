@@ -16,8 +16,8 @@ of users and some of the most influential businesses of our day and age.
 
 
 ## How many potential mentors have agreed to mentor this year?
-Mentors: Cornelius, Ancor, Imobach, Josef, Artem, Stella, Henne, Christian, Darix, Lars, Andre, Miquel, Flavio
-(13 for 12 projects)
+Mentors: Cornelius, Ancor, Imobach, Josef, Artem, Stella, Henne, Christian, Darix, Lars, Andre, Miquel, Flavio, Jordi
+(14 for 14 projects)
 
 ## How will you keep mentors engaged with their students?  (1000 char)
 Our mentors are experienced long time contributors to Open Source in general,
