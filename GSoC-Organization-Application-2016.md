@@ -97,12 +97,12 @@ Linux, Operating System, Distributions, Web Development, Virtualization, Configu
 http://101.opensuse.org/gsoc/
 
 ## Short Description (180 characters)
-openSUSE is a Free Software project to promote the use of Linux everywhere. It's focus is distributing a Linux operating system and developing the tools to be able to do that.
+openSUSE is a Free Software project to promote the use of Linux everywhere. It's focus is distributing Linux operating systems and developing the tools to be able to do that.
 
 (174 characters)
 
 ## Long Description (2000 characters, markdown allowed)
-The openSUSE project is a worldwide effort that promotes the use of Linux everywhere. openSUSE creates one of the world's best Linux distributions, working together in an open, transparent and friendly manner as part of the worldwide Free and Open Source Software community.
+The openSUSE project is a worldwide effort that promotes the use of Linux everywhere. openSUSE creates two of the world's best Linux distributions, working together in an open, transparent and friendly manner as part of the worldwide Free and Open Source Software community.
 
 The project is controlled by its community and relies on the contributions of individuals, working as testers, writers, translators, usability experts, artists and ambassadors or developers. The project embraces a wide variety of technology, people with different levels of expertise, speaking different languages and having different cultural backgrounds.
 
