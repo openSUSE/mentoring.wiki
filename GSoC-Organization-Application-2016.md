@@ -1,10 +1,19 @@
 # Organization Application
 ## Why does your org want to participate in Google Summer of Code? (1000 char)
-That all people world wide have the freedom to run, copy, distribute, study, change and improve the software they use are the reasons we have started openSUSE. For us, as a Linux distribution, that integrates, maintains and provides access to thousands of Open Source software projects, a healthy, innovative and growing developer community is the key to success. We believe that one of the most important of our tasks is to bring in new hackers with new perspectives, backgrounds and ideas into the community. And what better program exists to make this possible for students than GSoC?
+That all people have the freedom to run, copy, distribute, study,
+change and improve the software they use is the reason we have started
+openSUSE. For us as a Linux distribution that integrates, maintains and provides
+access to thousands of Open Source software projects, a healthy and
+growing developer community is the key to success. It is important for us
+to bring in new people with new perspectives and backgrounds into the community.
+GSoC is the opportunity to do that. openSUSE is a perfect fit for GSoC because
+we can offer projects in different areas of Open Source. Students will
+be mentored by experienced hackers from one of the oldest and diverse Open Source
+communities with well thought out structures, processes and infrastructure. And
+we are also prepared to advertise GSoC and the ideas that are at the heart of it
+to our whole community, which not only consists of developers but also millions
+of users and some of the most influential businesses of our day and age.
 
-openSUSE is a perfect fit for GSoC because we can offer a wide array of projects from many different areas of Open Source and because students will be mentored by very experienced Free Software hackers that are part of one of the biggest and diverse Open Source projects on this planet. We can offer to students well thought out structures, processes and infrastructure that reflect our experience with **introducing people to Open Source since day one of our existence. Bringing in new people is simply in our genes. It is also one of our goals to advertise GSoC and the ideas that are at the heart of it which we believe so much in, to our whole community, which not only consists of developers but also millions of users and some of the most influential businesses of our day and age.**
-
-(1375 characters)
 
 ## How many potential mentors have agreed to mentor this year?
 Mentors: Cornelius, Ancor, Imobach, Josef, Artem, Stella, Henne, Christian, Darix, Lars, Andre, Miquel, Flavio
