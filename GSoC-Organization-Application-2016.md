@@ -20,63 +20,41 @@ Mentors: Cornelius, Ancor, Imobach, Josef, Artem, Stella, Henne, Christian, Dari
 (13 for 12 projects)
 
 ## How will you keep mentors engaged with their students?  (1000 char)
-Our mentors are long time Open Source contributors in general and to openSUSE in particular. Furthermore, most of our mentors already participated in previous years in GSoC, either as student or as mentor. Thus, all of our mentors are familiar with working in an Open Source environment and the structure of GSoC. We also describe thoroughly what we expect from a good mentor in our mentoring guidelines: http://101.opensuse.org/mentor/
+Our mentors are experienced long time contributors to Open Source in general,
+to openSUSE in particular, and most of them already participated in previous
+GSoC iterations, either as student or as mentor. openSUSE mentors are prepared
+by our Administration team to build long term relationships with their students,
+with a focus on setting goals and expectations, tracking and reporting the
+progress and agile collaboration. We describe thoroughly what we expect from a
+good mentor in our mentoring guidelines: http://101.opensuse.org/mentor/
 
-During the community bonding period we will kick off a full day mentor training in which we will come together to discuss and share best practices about mentor student collaboration and tools we can use to support this (like github, Trello, IRC, Mailing lists). To share our experiences during the program, we will organize a bi-weekly mentor meeting and a final retrospective to evaluate our participation.
-
-(988 characters)
-
-Ideas:
-- Most mentors are long time contributors
-- Most mentors are experienced with working in open source 
-- Most mentors already participated in previous year in GSoC (either as Mentor or as Student)
-- we provide a full day of mentor training in individual sessions before GSoC starts
-- Tools: trello, irc, ml
-- best practices how to work together
-- our own conference, brings students and mentors together
-- we'll organize a kick-off meeting to discuss what we expect/provide during the community bonding period
-- our organization provides ongoing training, help and conflict resolution for mentors/students
-- planning weekly mentoring meeting?
-- organizers will hold regular discussions with both mentors and mentees about their relationship
-- we'll organize a retrospective meeting with all participants to discuss what went well and what didn't 
+Additionally our administration team will kick off a full day mentor training during
+the community bonding period in which all mentors will come together to discuss
+best practices about mentor/student collaboration and tools we can use
+to support this like github, Trello, IRC etc. To share our experiences
+during the program and to address challenges we'll organize a bi-weekly mentor
+and a final retrospective meeting.
 
 ## How will you help your students stay on schedule to complete their projects? (1000 char)
-- We put the mentees needs first, not the mentors or organizations
-- We'll focus on building a relationship with the mentee through trust and respect
-- Mentors are encouraged to serve as role model for the mentee
-- We strongly encourage proposals with a well-thought-out project plan
-- We'll always spotlight the mentees/mentors need for fun and entertainment
-- Our mentors will set up regular milestones that get reviewed
-- We are open to adapt projects and milestones during the process
-- we provide infrastructure: tooling, blogging, communication (mail, irc etc.)
-- in person meetings at our own conference
-- equip their mentors with everything we can
+We believe in putting the mentees needs first. Mentoring is about them, not about the mentors or openSUSEs needs. So we always spotlight the mentees need for fun. We encourage proposals that set clear goals for the project and expectations from students. Mentors are required set up regular milestones that get reviewed and celebrated together. We believe that communicating on a regular schedule (daily at least) is what bonds mentors/mentee and we consider the consistency of that relationship very important. 
+
+The administration team is focused on providing the best infrastructure for nurturing these relationships with tooling, marketing and guidance through regular discussions with both mentors and mentees.
 
 ## How will you get your students involved in your community during GSoC?  (1000 char)
-We will integrate the students as valued members of our community from the first day, with all rights and duties. That means, we will teach them from the very beginning communication skills which are necessary when working in an Open Source project like using IRC or mailing lists. To keep track of the progress and bring them in contact with other community members, the students have to write a mandatory work report every week to our project mailing list. In addition, every student has to write several blog article (at minimum a midterm report and a retrospective) for our news portal https://news.opensuse.org/.
+From the first day we'll integrate the students as valued members of our community, with all rights and obligations. We will emphasize the need for communication as the basis of all collaboration in an Open Source project by
+having students report (at least weekly) about their progress to our community including mid-term and retrospective blog posts for our news portal https://news.opensuse.org/
 
-To promote the communication between other GSoC students, we will also organize regular GSoC meetings to collaborate and share experiences among students and mentors. To meet other community members in person we will have our openSUSE Conference in summer 2016. We will encourage our students to participate and help them financial with our Travel Support Progam (https://en.opensuse.org/openSUSE:Travel_Support_Program).
-
-(1033 characters) 
-
-- Writing blog articles
-- Reporting to our mailing list every week
-- full engaged community members with all rights etc...
-- follows from our project structure
-- openSUSE conference
+To promote the collaboration between the students, to share experiences and to address challenges the administration team will organize bi-weekly student meetings. Additionally we will encourage our students to visit our own openSUSE Conference (end of June), they will enjoy priority with our travel support program: https://en.opensuse.org/openSUSE:Travel_Support_Program
 
 ## How will you keep students involved with your community after GSoC?  (1000 char)
-We already take the first step when selecting only students with an intention of a long term contribution to openSUSE. One of our most important point in our mentoring guideline is to build a relationship between the student and the mentor and always have a lot of fun. People join because of the technology but they stay because of the community, therefore we believe a strong relationship is so important. 
+It's our believe that students join Open Source because of the technology but they
+stay because of the community of people. We will emphasize selecting students with
+the intention of a long term contribution to openSUSE and we train our mentors to
+focus on building a personal relationship with the student.
 
-To actively support the contribution after GSoC, we offer each student a proper follow up project. The follow up project aims that the students take over more and more responsibilities and realize that they're an important part of openSUSE. To lower the barrier of contributing to openSUSE for students, we started the openSUSE 101 program. On our portal (http://101.opensuse.org) we collect interesting projects and contact information to experienced mentors to help get in touch with new areas of openSUSE.
-
-(916 chars)
-
-To get more contributors, openSUSE started 
-- before gsoc ends every student gets offered a follow up project
-- one criteria to select the students is a long term perspective in contributing in open source / opensuse
-- our own mentoring program 101.opensuse.org
-- we also participate in other programs (like RGSoC)
+To actively support the contribution afterward, we are prepared to offer students
+follow up projects before GSoC is over. Either with the same mentor or projects
+from our own mentoring program openSUSE 101 (http://101.opensuse.org)
 
 ## Has your org been accepted as a mentoring org in Google Summer of Code before?
 Yes. We participated in 2006, 2008, 2009, 2011, 2012, 2013 and 2014.
