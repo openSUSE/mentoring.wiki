@@ -94,7 +94,11 @@ openSUSE Linux - The makers' choice for sysadmins, developers and desktop users.
 GNU General Public License (GPL)
 
 ## Organization Category
-TODO: Operating Systems
+TODO: 
+- Operating Systems
+- Web
+- Other
+- Progamming Languages and Development Tools
 
 ## Technology Tags
 Ruby on Rails, Ruby, Java Script, Angular, Docker, Linux, Packaging, Apache, YaST, Git,  
