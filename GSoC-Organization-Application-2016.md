@@ -20,9 +20,9 @@ Mentors: Cornelius, Ancor, Imobach, Josef, Artem, Stella, Henne, Christian, Dari
 (13 for 12 projects)
 
 ## How will you keep mentors engaged with their students?  (1000 char)
-We set great value upon that all of our mentors are long time Open Source contributors in general and to openSUSE in particular. Furthermore, most of our mentors already participated in previous years in GSoC, either as student or as mentor. Thus, all of our mentors are familiar with working in an Open Source environment and the structure of GSoC.
+Our mentors are long time Open Source contributors in general and to openSUSE in particular. Furthermore, most of our mentors already participated in previous years in GSoC, either as student or as mentor. Thus, all of our mentors are familiar with working in an Open Source environment and the structure of GSoC. We also describe thoroughly what we expect from a good mentor in our mentoring guidelines: http://101.opensuse.org/mentor/
 
-Before GSoC starts officially, our Administration team will kick off a full day mentor training in which we will come together to discuss and share best practices in guidance, collaboration and how we will use tools to support us (like Trello, IRC, Mailing lists). To also share our experiences ongoing, we will organize mentor meetings on a regular basis and a final retrospective to evaluate our participation. This structure will provide training and help for our mentors and helps to improve our GSoC participation. In our mentoring guideline we described thoroughly what we expect from a good mentor: http://101.opensuse.org/mentor/
+During the community bonding period we will kick off a full day mentor training in which we will come together to discuss and share best practices about mentor student collaboration and tools we can use to support this (like github, Trello, IRC, Mailing lists). To share our experiences during the program, we will organize a bi-weekly mentor meeting and a final retrospective to evaluate our participation.
 
 (988 characters)
 
