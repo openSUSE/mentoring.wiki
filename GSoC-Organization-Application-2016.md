@@ -79,9 +79,7 @@ No
 2005
 
 ## Anything else we should know? (500 character)
-- Organized GSoC meetup at local university in Nuremberg
-- https://news.opensuse.org/2016/01/14/opensuse-expands-outreach-for-google-summer-of-code/
-- openSUSE conference
+We already had a local GSoC meetup at the University of Applied Science in Nuremberg where we had a lot of interesting conversations with students. A blog article about this event can be found here: https://news.opensuse.org/2016/01/14/opensuse-expands-outreach-for-google-summer-of-code/. Furthermore we will have our own Conference in summer in Nuremberg and we will encourage our students to attend. To help with financial needs, we have our Travel Support Program
 
 # Organization Profile
 ## Website URL
