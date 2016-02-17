@@ -31,7 +31,7 @@ during the program and to address challenges we'll organize a bi-weekly mentor
 and a final retrospective meeting.
 
 ## How will you help your students stay on schedule to complete their projects? (1000 char)
-We believe in putting the mentees needs first. Mentoring is about them, not about the mentors or openSUSEs needs. So we always spotlight the mentees need for learning, purpose, and fun. We encourage proposals that set clear goals for the project and expectations from students. Mentors are required set up regular milestones that get reviewed and celebrated together. We believe that communicating on a regular schedule (daily at least) is what bonds mentors/mentee and we consider the consistency of that relationship very important. 
+We believe in putting the mentees needs first. Mentoring is about them, not about the mentors or openSUSEs needs. So we always spotlight the mentees need for learning, purpose, and fun. We encourage proposals that set clear goals for the project and expectations from students. Mentors are required to set up regular milestones that get reviewed and celebrated together. We believe that communicating on a regular schedule (daily at least) is what bonds mentors/mentee and we consider the consistency of that relationship very important. 
 
 The administration team is focused on providing the best infrastructure for nurturing these relationships with tooling, marketing and guidance through regular discussions with both mentors and mentees.
 
