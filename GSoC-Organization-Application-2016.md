@@ -1,17 +1,12 @@
 # Organization Application
 ## Why does your org want to participate in Google Summer of Code? (1000 char)
-That all people have the freedom to run, copy, distribute, study,
-change and improve the software they use is the reason we have started
-openSUSE. For us as a Linux distribution that integrates, maintains and provides
-access to thousands of Open Source software projects, a healthy and
+We started openSUSE with the principles of free software as primary driver, to give all people the freedom to run, copy, distribute, study, change and improve the software they use. As Linux distribution we integrate, maintain and provide access to thousands of Open Source software projects. A healthy and
 growing developer community is the key to success. It is important for us
 to bring in new people with new perspectives and backgrounds into the community.
 GSoC is the opportunity to do that. openSUSE is a perfect fit for GSoC because
 we can offer projects in different areas of Open Source. Students will
 be mentored by experienced hackers from one of the oldest and diverse Open Source
-communities with well thought out structures, processes and infrastructure. And
-we are also prepared to advertise GSoC and the ideas that are at the heart of it
-to our whole community, which not only consists of developers but also millions
+communities with proven structures, processes and infrastructure. We are prepared to advertise GSoC and the ideas that are at the heart of it to our whole community, which not only consists of developers but also millions
 of users and some of the most influential businesses of our day and age.
 
 
@@ -36,7 +31,7 @@ during the program and to address challenges we'll organize a bi-weekly mentor
 and a final retrospective meeting.
 
 ## How will you help your students stay on schedule to complete their projects? (1000 char)
-We believe in putting the mentees needs first. Mentoring is about them, not about the mentors or openSUSEs needs. So we always spotlight the mentees need for fun. We encourage proposals that set clear goals for the project and expectations from students. Mentors are required set up regular milestones that get reviewed and celebrated together. We believe that communicating on a regular schedule (daily at least) is what bonds mentors/mentee and we consider the consistency of that relationship very important. 
+We believe in putting the mentees needs first. Mentoring is about them, not about the mentors or openSUSEs needs. So we always spotlight the mentees need for learning, purpose, and fun. We encourage proposals that set clear goals for the project and expectations from students. Mentors are required set up regular milestones that get reviewed and celebrated together. We believe that communicating on a regular schedule (daily at least) is what bonds mentors/mentee and we consider the consistency of that relationship very important. 
 
 The administration team is focused on providing the best infrastructure for nurturing these relationships with tooling, marketing and guidance through regular discussions with both mentors and mentees.
 
