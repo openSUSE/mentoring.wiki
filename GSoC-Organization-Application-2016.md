@@ -8,8 +8,8 @@ we offer projects in different areas of Open Source. Students are mentored by ex
 
 
 ## How many potential mentors have agreed to mentor this year?
-Mentors: Cornelius, Ancor, Imobach, Josef, Artem, Stella, Henne, Christian, Darix, Lars, Andre, Miquel, Flavio, Jordi
-(14 for 14 projects)
+Mentors: Cornelius, Ancor, Imobach, Josef, Artem, Stella, Henne, Christian, Darix, Lars, Andre, Miquel, Flavio, Jordi, Ladislav, Mauro
+(16 for 15 projects)
 
 ## How will you keep mentors engaged with their students?  (1000 char)
 Our mentors are experienced long-time contributors to Open Source,
