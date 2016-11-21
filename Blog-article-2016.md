@@ -1,3 +1,4 @@
+![gsoc](https://developers.google.com/open-source/gsoc/resources/downloads/GSoC-logo-horizontal-800.png)
 # Google Summer of Code Retrospective
 It is getting colder in Germany and eventually time to recap Google Summer of Code 2016. This year we had six great students and in August [Google announced](https://summerofcode.withgoogle.com/archive/2016/organizations/5377981685956608/) that all of our students successfully finished their projects. What great news!
 
