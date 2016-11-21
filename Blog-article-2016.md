@@ -1,10 +1,21 @@
 ![gsoc](https://developers.google.com/open-source/gsoc/resources/downloads/GSoC-logo-horizontal-800.png)
-It is getting colder in Germany and eventually time to recap Google Summer of Code 2016. This year we had six great students and in August [Google announced](https://summerofcode.withgoogle.com/archive/2016/organizations/5377981685956608/) that all of our students successfully finished their projects. What great news!
+
+It is getting colder in Germany, so it's a time to recap Google Summer of Code 2016. This year we had six great students and in August [Google announced](https://summerofcode.withgoogle.com/archive/2016/organizations/5377981685956608/) that all of our students successfully finished their projects. What great news!
 
 ## All good things come to an end
-This year was especially exciting as we did not make it into GSoC in 2015 and therefore all of our mentors and students worked particular hard to prepare and realize this years edition.
+This year was especially exciting as we did not make it into GSoC in 2015 and therefore all of our mentors and students worked particularly hard to prepare and realize this year's edition.
 
-Hernán Schmidt, a first time GSoC mentor, told us about "the great experience to guide a young developer and see him growing". His student, Rishabh Saxena, who worked on the Open Source Event Manager (OSEM) writes in his final [blog article](https://rishabhstr.wordpress.com/2016/08/14/gsoc-16-last-week/) that he learned test driven development and web security. He even participates in this year Mozilla Winter of Security. Ana Maria Martinez Gomez, who also worked on OSEM, [reports](https://gsocwithopensuse.wordpress.com/2016/08/23/gsoc-comes-to-an-end/) about the great experience working in an Open Source community and attending the openSUSE Conference in Nuremberg. Seeing his project evolving and learning about continues integration tools like Travis was what [Joaquín Yeray Martín de la Nuez](https://joaquinyeray.me/2016/08/17/finishing-my-gsoc-project/) values the most. That GSoC is not only about coding, but also about meeting people and making friends, [Matheus Fernandes](http://msfernandes.github.io/blog/2016/08/20/Final-evaluation) refers to. However, [Shalom Ray](https://shalom7blog.wordpress.com/2016/08/23/there-is-no-real-ending/) describes that he also went through not so great and wonderful times while he developed to a better developer this summer. If you are interested in Java Script and Jangouts, you should check out [Martin Garcia's blog](https://thingsofgeek.com/).
+Hernán Schmidt, a first time GSoC mentor, told us about "the great experience to guide a young developer and see him grow". His student, Rishabh Saxena, who worked on the [Open Source Event Manager (OSEM)](http://osem.io/) writes in his final [blog article](https://rishabhstr.wordpress.com/2016/08/14/gsoc-16-last-week/) that he learned test driven development and web security. He is now even participating in this year's Mozilla Winter of Security!
+
+Ana Maria Martinez Gomez, who also worked on OSEM, [reports](https://gsocwithopensuse.wordpress.com/2016/08/23/gsoc-comes-to-an-end/) about the great experience of working in an Open Source community and attending the openSUSE Conference in Nuremberg.
+
+Seeing his project evolve and learning about continued integration tools like Travis was what [Joaquín Yeray Martín de la Nuez](https://joaquinyeray.me/2016/08/17/finishing-my-gsoc-project/) values the most.
+
+[Matheus Fernandes](http://msfernandes.github.io/blog/2016/08/20/Final-evaluation) really liked that GSoC is not only about coding, but also about meeting people and making friends.
+
+However, [Shalom Ray](https://shalom7blog.wordpress.com/2016/08/23/there-is-no-real-ending/) describes that he also went through not so great and wonderful times while he developed to a better developer this summer.
+
+If you are interested in JavaScript and [Jangouts](https://github.com/jangouts/jangouts), an open source Google Hangouts alternative, you should check out [Martin Garcia's blog](https://thingsofgeek.com/).
 
 ## Mentor Summit
 ![SFO](http://paste.opensuse.org/view/raw/6209209c)
@@ -12,7 +23,7 @@ Every year, Google invites two mentors from every organization to the Mentor Sum
 
 ![Chocolate table](http://paste.opensuse.org/view/raw/bc9a4c5f)
 
-To recover from all the amazing talks and conversations, the attendees organized a chocolate table with chocolate from almost all around the world. Beside attending the conference we also had time for sight seeing and we visited for instance the Computer History Museum in Mountain View and the Twin Peaks in San Francisco.
+To recover from all the amazing talks and conversations, the attendees organized a chocolate table with different chocolates from all over the world. Besides attending the conference, we also had some time for sightseeing, so we visited the Computer History Museum in Mountain View and the Twin Peaks in San Francisco.
 
 ## Wrapping up for next year
-Meanwhile  [Google announced](https://opensource.googleblog.com/2016/10/announcing-google-code-in-2016-and.html) already Google Summer of 2017. For open source organizations the application period starts  January 19, for interested students on March 20. If you are interested to participate as student, mentor or adminstrator, get in touch with Christian or Henne and get more information on the official [GSoC page](https://developers.google.com/open-source/gsoc/). 
+Meanwhile, [Google already announced](https://opensource.googleblog.com/2016/10/announcing-google-code-in-2016-and.html) Google Summer of Code 2017. For open source organizations the application period starts on January 19, and for interested students on March 20. If you are interested in participating as student, mentor or administrator, get in touch with Christian or Henne and get more information on the official [GSoC page](https://developers.google.com/open-source/gsoc/).
