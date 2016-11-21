@@ -14,5 +14,5 @@ Every year, Google invites two mentors from every organization to the Mentor Sum
 
 To recover from all the amazing talks and conversations, the attendees organized a chocolate table with chocolate from almost all around the world. Beside attending the conference we also had time for sight seeing and we visited for instance the Computer History Museum in Mountain View and the Twin Peaks in San Francisco.
 
-## Every end is the beginning of something new
+## Wrapping up for next year
 Meanwhile  [Google announced](https://opensource.googleblog.com/2016/10/announcing-google-code-in-2016-and.html) already Google Summer of 2017. For open source organizations the application period starts  January 19, for interested students on March 20. If you are interested to participate as student, mentor or adminstrator, get in touch with Christian or Henne and get more information on the official [GSoC page](https://developers.google.com/open-source/gsoc/). 
