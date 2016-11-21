@@ -9,8 +9,7 @@ Hernán Schmidt, a first time GSoC mentor, told us about "the great experience t
 ## Mentor Summit
 Every year, Google invites two mentors from every organization to the Mentor Summit at the Google Campus in California. This year, Hernán and Christian attended for openSUSE and Stella and Jan-Frederik for FOSDEM. It was an amazing experience being in Silicon Valley and collaborating with FOSS contributors from all around the world to make GSoC better and more successful. The Mentor Summit is organized as an unconference, which means that the content is arranged by the attendees. We especially collaborated in two sessions about our conference tool [OSEM](http://osem.io) and the [openSUSE 101](http://101.opensuse.org) mentoring page. 
 
-
-file:///home/cbruckmayer/Downloads/IMG_0451.JPG
+![Chocolate table](http://paste.opensuse.org/view/raw/bc9a4c5f)
 
 To recover from all the amazing talks and conversations, the attendees organized a chocolate table with chocolate from almost all around the world. Beside attending the conference we also had time for sight seeing and we visited for instance the Computer History Museum in Mountain View and the Twin Peaks in San Francisco.
 
