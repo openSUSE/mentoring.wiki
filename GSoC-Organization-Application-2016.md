@@ -104,10 +104,10 @@ https://github.com/openSUSE/mentoring/blob/gh-pages/templates/gsoc.md
 Portus, YaST, OSEM, Jangouts, Machinery, Others
 
 ## IRC Channel
-\#opensuse-project @ freenode
+https://en.opensuse.org/openSUSE:IRC_list
 
 ## Mailing List
-opensuse-project@opensuse.org
+https://languages.opensuse.org/openSUSE:Mailing_lists
 
 ## Email
 opensuse-project@opensuse.org
