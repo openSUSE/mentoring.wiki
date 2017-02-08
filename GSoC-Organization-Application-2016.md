@@ -55,7 +55,7 @@ Furthermore, we will have our own conference this summer in Nuremberg and we wil
 https://opensuse.org/
 
 ## Tagline
-openSUSE Linux - The makers' choice for sysadmins, developers and desktop users.
+The makers' choice for sysadmins, developers and desktop users.
 
 ## Logo
 
@@ -63,14 +63,10 @@ openSUSE Linux - The makers' choice for sysadmins, developers and desktop users.
 GNU General Public License (GPL)
 
 ## Organization Category
-TODO: 
 - Operating Systems
-- Web
-- Other
-- Programming Languages and Development Tools
 
 ## Technology Tags
-Ruby on Rails, Ruby, Java Script, Angular, Docker, Linux, Packaging, Apache, YaST, Git,  
+Ruby on Rails, Ruby, Java Script, Angular, Docker, Linux, Packaging  
 
 ## Topic Tags
 Linux, Operating System, Distributions, Web Development, Virtualization, Configuration Management
@@ -89,25 +85,37 @@ The openSUSE project is a worldwide effort that promotes the use of Linux everyw
 The project is controlled by its community and relies on the contributions of individuals, working as testers, writers, translators, usability experts, artists and ambassadors or developers. The project embraces a wide variety of technology, people with different levels of expertise, speaking different languages and having different cultural backgrounds.
 
 ## Application Instructions
-https://github.com/openSUSE/mentoring/blob/gh-pages/templates/gsoc.md
+Contact your mentor early and to get to know his expectations is the most important task before start writing your proposal. Furthermore we require to send at least one pull request fixing a junior job (this is **mandatory**). This makes sure that we get to know each other and see how you work and communicate.
+
+There are plenty of blog articles out there how to write a good GSoC proposal ([Teo Mrnjavac](http://teom.org/blog/kde/how-to-write-a-kick-ass-proposal-for-google-summer-of-code/)). If you want to follow a template, this one is a good starting point:
+
+**Introduction:** Your software project should solve a clearly defined problem. Before offering the solution (your Google Summer of Code project), you should first define the problem. What’s the current state of things? What’s the issue you wish to solve and why? This is somewhat like an elevator pitch.
+
+**Project goals:** This section should again be short and to the point, and it might be a good idea to format it like a list. You should propose a clear list of deliverables, explaining exactly what you promise to do and what you do not plan to do.
+
+**Implementation:** This section can be longer and more detailed. You should describe what you plan to do as a solution for the problem you defined earlier.
+
+**Timeline:** With the timeline you show that you understand the problem, that you have thought hard about a solution, and that you have also broken the solution down into manageable bits. A modest, realistic and detailed timeline is much better than a timeline that promises to move mountains.
+
+**About me:** Write a few lines about you.
 
 ## Proposal Tags
-Portus, YaST, OSEM, Jangouts, Machinery, Others
+Portus, YaST, OSEM, Jangouts, Others
 
 ## IRC Channel
 https://en.opensuse.org/openSUSE:IRC_list
 
 ## Mailing List
-https://languages.opensuse.org/openSUSE:Mailing_lists
+https://en.opensuse.org/openSUSE:Mailing_lists
 
 ## Email
 opensuse-project@opensuse.org
 
 ## Google+
-+openSUSE
+https://plus.google.com/+openSUSE
 
 ## Blog
 https://news.opensuse.org/
 
 ## Twitter
-@opensuse
+https://twitter.com/@opensuse
