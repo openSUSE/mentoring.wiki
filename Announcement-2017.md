@@ -14,4 +14,4 @@ Compared to YaST, [Jangouts](https://github.com/jangouts/jangouts) is still a ne
 
 The [application period](https://developers.google.com/open-source/gsoc/timeline) already opens this Monday (March 20). Students who are interested should get in touch with mentors and community before start writing an application proposal. Google will announce accepted students on May 4, the official coding period will be from May 30 - August 29. 
 
-This was just a wrap up, if you're interested in participating in Google Summer of Code, please visit our openSUSE 101 mentoring website for more information about projects and application.
+This was just a wrap up, if you're interested in participating in Google Summer of Code, please visit our [openSUSE 101 mentoring website](http://101.opensuse.org/gsoc/) for more information about projects and application.
