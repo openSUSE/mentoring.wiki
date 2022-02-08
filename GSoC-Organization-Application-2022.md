@@ -31,7 +31,7 @@ Yes
 ## Which years did your org participate in GSoC?
 2021, 2020, 2018, 2017, 2016, , 2014, 2013, 2012, 2011, , 2009, 2008, , 2006
 
-## How many students did your org accept for 2020?
+## How many students did your org accept for 2021?
 7
 
 ## How many of your org's 2021 students have been active in your community in the past 60 days?
