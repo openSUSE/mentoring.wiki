@@ -4,11 +4,11 @@
 
 * Read the links and instructions given on [101.opensuse.org](https://101.opensuse.org/#mentee) for mentees. All projects are listed on the mentee page.
 
-* Choose one of the projects listed and click on the `more details` to get informaiton about the specific project. 
+* Choose one of the projects listed and click on the `more details` to get information about the specific project. 
 
 * The link will bring you to a github page for the openSUSE organization dedicated to mentoring.
 
-* Use the github comments and/or contact information to talk with a prospective mentors about what they expect of GSoC applicants and get help from them to refine your project ideas. Listening to your mentors' recommendations is very important at this stage!
+* Use the github comments and/or contact information to talk with a prospective mentor about what goals a GSoC applicant aims to achieve and receive help from them to refine your project ideas. Listening to your mentors' recommendations is very important at this stage! Understanding what mentors expect from you as a student and decide how often there should be communication between the mentor and mentee. 
 
 * Admins of the project encourage GSoC contributors to fix a bug or make a pull request (or equivalent) prior to an application, we do appreciate an contribution you can provide. Your code doesn't have to be accepted or merged, but it will be visible to the public and let others in the community know you are willing to contribute to the project. Your PR does have to be your own work (mentor help is ok, code you didn't write is not).
 
