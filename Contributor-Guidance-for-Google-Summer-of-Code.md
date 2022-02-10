@@ -10,7 +10,7 @@
 
 * Use the github comments and/or contact information to talk with a prospective mentors about what they expect of GSoC applicants and get help from them to refine your project ideas. Listening to your mentors' recommendations is very important at this stage!
 
-* Admins of the project anticipate GSoC contributors to fix a bug or make a pull request (or equivalent) prior to an application, we do appreciate an contribution you can provide. Your code doesn't have to be accepted or merged, but it will be visible to the public and let others in the community know you are willing to contribute to the project. Your PR does have to be your own work (mentor help is ok, code you didn't write is not).
+* Admins of the project encourage GSoC contributors to fix a bug or make a pull request (or equivalent) prior to an application, we do appreciate an contribution you can provide. Your code doesn't have to be accepted or merged, but it will be visible to the public and let others in the community know you are willing to contribute to the project. Your PR does have to be your own work (mentor help is ok, code you didn't write is not).
 
 ## Write your application (with help from your mentors!) 
 
@@ -28,13 +28,14 @@ Communication is probably the most important part of the application process. Ta
 
 ### What goes in an application?
 
-An ideal application will contain 5 things:
+An ideal application will contain 6 things:
 
 * A descriptive title including the name of the project you want to work with (if this is missing, your application may be rejected!)
 * Information about you, including contact information.
 * Link to a code contribution you have made to your organization. (Usually this is a link to a pull request.)
 * Information about your proposed project. This should be fairly detailed and include a timeline.
 * Information about other commitments that might affect your ability to work during the GSoC period. (exams, classes, holidays, other jobs, weddings, etc.) We can work around a lot of things, but it helps to know in advance.
+* In the application, list a link to your contribution. 
 
 ### Getting in Touch
 
