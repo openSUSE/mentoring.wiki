@@ -29,7 +29,7 @@ It's our belief that students join Open Source because of the technology, but th
 Yes
 
 ## Which years did your org participate in GSoC?
-2021, 2020, 2018, 2017, 2016, , 2014, 2013, 2012, 2011, , 2009, 2008, , 2006
+2021, 2020, 2018, 2017, 2016, 2014, 2013, 2012, 2011, 2009, 2008, 2006
 
 ## How many students did your org accept for 2021?
 7
