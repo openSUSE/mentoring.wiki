@@ -48,7 +48,7 @@ Each year we advocate for people to get involved with mentoring in GSoC. A proje
 ## If your org has applied for GSoC before but not been accepted, select the years:
 2015
 
-What year was your project started?
+## What year was your project started?
 2005
 
 ## Where does your source code live?
