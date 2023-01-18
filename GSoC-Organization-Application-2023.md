@@ -10,7 +10,7 @@ We started openSUSE with the principles of free software as primary driver to gi
 The organization would consider a successful summer to be turning each mentee into a long-time open-source contributor. Giving each mentee the knowledge, skills and passion to pursue their software development goals is the standard our organization strives to achieve. We want give them the confidence and knowledge to apply for developer position. Having the mentees become contributing members of the open-source development community is the ultimate organizational goal. Having new mentors join our mentorship efforts is also a successful step toward on boarding new develops and contributors.
 
 
-## How many potential mentors have agreed to student this year?
+## How many potential mentors have agreed to mentor students this year?
 4-10 for 2022. Each year is different
 
 ## How will you keep mentors engaged with their mentee?
