@@ -69,7 +69,7 @@ https://www.opensuse.org
 Our community creates, promotes, improves and documents open-source software.
 
 ## # Open source license
-GPLv2
+GPLv2 (or later)
 
 ## # Organization Category
 Operating Systems 
