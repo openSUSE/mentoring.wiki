@@ -1,1 +1,0 @@
-Welcome to the mentoring wiki! On this page you will find details needed for a [Google Summer of Code](https://summerofcode.withgoogle.com) application. The information contains historical data for the openSUSE Project's participation on GSoC and administrators should updated a new wiki application for each year so the needed information for an application is up-to-date.
