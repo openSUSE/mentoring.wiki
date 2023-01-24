@@ -6,17 +6,17 @@
 
 * Choose one of the projects listed and click on the `more details` to get information about the specific project. 
 
-* The link will bring you to a github page for the openSUSE organization dedicated to mentoring.
+* The `more details` [link](https://101.opensuse.org/#mentee) will bring you to a github page (listed project as an issue) that lists details of that specific Google Summer of Code project under openSUSE's mentoring organization.
 
-* Use the github comments and/or contact information to talk with a prospective mentor about what goals a GSoC applicant aims to achieve and receive help from them to refine your project ideas. Listening to your mentors' recommendations is very important at this stage! Understanding what mentors expect from you as a student and decide how often there should be communication between the mentor and mentee. 
+* Use the github comments and/or contact information to talk with a prospective mentor about what goals a GSoC applicant aims to achieve. Contributors can receive help from the creator of the issue (listed project) to refine the project ideas. Listening to your mentors' recommendations is very important at this stage! Understanding what mentors expect from you as a contributor and decide together on how often there should be communication between the mentor and contributor. 
 
-* Admins of the project encourage GSoC contributors to fix a bug or make a pull request (or equivalent) prior to an application, we do appreciate an contribution you can provide. Your code doesn't have to be accepted or merged, but it will be visible to the public and let others in the community know you are willing to contribute to the project. Your PR does have to be your own work (mentor help is ok, code you didn't write is not).
+* Admins of the project encourage GSoC contributors to fix a bug or make a pull request (or equivalent) prior to an application, we do appreciate an contribution you can provide. Your code doesn't have to be accepted or merged, but it will be visible to the public and let others in the community know you are willing to contribute to projects. Your pull request (PR) does have to be your own work. A mentors help is ok, but code you did not write is not.
 
 ## Write your application (with help from your mentors!) 
 
 * The 2022 application template is available here. All applications must go through Google's application system; we can't accept any application unless it is submitted there.
 
-* Use the descriptive title and include your project name in Google's system. Good example: "openQA: Container-based backend for openQA" Bad example: "My gsoc project"
+* Use the descriptive title and include your project name in Google's system. Good example: "Automatic system tuning for openSUSE" Bad example: "My gsoc project"
 
 * Make it easy for your mentors to give you feedback. If you're using Google docs, enable comments and submit a "draft" (we can't see the "final" versions until applications close). If you're using a format that doesn't accept comments, make sure your email is on the document and don't forget to check for feedback!
 
@@ -40,8 +40,9 @@ An ideal application will contain 6 things:
 ### Getting in Touch
 
 * [Chat](https://chat.opensuse.org/)
-* [Telegram](https://en.opensuse.org/openSUSE:Telegram)
+* [Telegram](https://t.me/opensuse) Bridged with with [Discord](https://discord.gg/opensuse) and [Matrix](https://matrix.to/#/#telegram:opensuse.org)
 * [Project email list](https://lists.opensuse.org/archives/list/project@lists.opensuse.org/)
+* [DevOps email list](https://lists.opensuse.org/archives/list/factory@lists.opensuse.org/)
 * [Contact Admin](https://en.opensuse.org/User:Ddemaio)
 
-The openSUSE Community has a [Code of Conduct](https://en.opensuse.org/Code_of_Conduct). Mentors, mentees and contributors are asked to abide by it as members of the openSUSE community.
+The openSUSE Community has a [Code of Conduct](https://en.opensuse.org/Code_of_Conduct). Mentors and contributors are asked to abide by it as members of the openSUSE community.
