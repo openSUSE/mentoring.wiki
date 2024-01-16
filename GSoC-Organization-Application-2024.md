@@ -74,8 +74,11 @@ GPLv2 (or later)
 ## # Organization Category
 Operating Systems 
 
-## # Tech Tags
-Linux, Python, Kubernetes, AI, Rust
+## # Organizational Technologies
+Python,Ruby, reactjs javascript, C/C++ Go
+
+## # Organization Topics 
+AIML, operating system developer tools, container kubernetes, security cryptography, systems management
 
 ## # Topic Tags
 Operating Systems, software quality, developer tools, containers
