@@ -29,7 +29,7 @@ It's our belief that contributors join Open Source because of the technology, bu
 Yes
 
 ## Which years did your org participate in GSoC?
-2022, 2021, 2020, 2018, 2017, 2016, 2014, 2013, 2012, 2011, 2009, 2008, 2006
+2023. 2022, 2021, 2020, 2018, 2017, 2016, 2014, 2013, 2012, 2011, 2009, 2008, 2006
 
 ## How many mentees did your org accept for 2022?
 5
@@ -38,7 +38,7 @@ Yes
 3
 
 ## For each year your organization has participated, counts of successful and total mentees:
-Accepted 2022: 4/5 2021: 6/7 2020: 3/3 2018: 2/2 2017: 5/5 2016: 6/6 2014: 14/14 2013: 10/12 2012: 9/12 2011: 13/14 2009: 6/9 2008: n/n 2006: n/n
+Accepted 2023: 8/8 2022: 4/5 2021: 6/7 2020: 3/3 2018: 2/2 2017: 5/5 2016: 6/6 2014: 14/14 2013: 10/12 2012: 9/12 2011: 13/14 2009: 6/9 2008: n/n 2006: n/n
 
 ## Is there an organization new to GSoC that you would like to refer to the program for 2023? Feel free to add a few words about why they'd be a good fit:
 Each year we advocate for people to get involved with mentoring in GSoC. A project that can be referred to is Bottles. Bottles is free and open source software that uses environments to help you easily manage and run Windows apps on Linux.
