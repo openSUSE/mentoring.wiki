@@ -37,12 +37,12 @@ References of 2009 to 2015 <https://www.google-melange.com/archive/gsoc>
 11
 
 ## How many of your org's 2024 mentees have been active in your community in the past 60 days?
-7
+9 - 12
 
 ## For each year your organization has participated, counts of successful and total mentees:
 2024: 11/11 2023: 8/8 2022: 4/5 2021: 6/7 2020: 3/3 2018: 2/2 2017: 5/5 2016: 6/6 2014: 14/14 2013: 10/12 2012: 9/12 2011: 13/14 2009: 6/9 2008: n/n 2006: n/n
 
-## Is there an organization new to GSoC that you would like to refer to the program for 2023? Feel free to add a few words about why they'd be a good fit:
+## Is there an organization new to GSoC that you would like to refer to the program for 2025? Feel free to add a few words about why they'd be a good fit:
 Each year we advocate for people to get involved with mentoring in GSoC. A project that can be referred to is Bottles. Bottles is free and open source software that uses environments to help you easily manage and run Windows apps on Linux.
 
 
