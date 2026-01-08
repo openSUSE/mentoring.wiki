@@ -29,20 +29,20 @@ It's our belief that contributors join Open Source because of the technology, bu
 Yes
 
 ## Which years did your org participate in GSoC?
-2024, 2023. 2022, 2021, 2020, 2018, 2017, 2016, 2014, 2013, 2012, 2011, 2009, 2008, 2006
+2025, 2024, 2023. 2022, 2021, 2020, 2018, 2017, 2016, 2014, 2013, 2012, 2011, 2009, 2008, 2006
 
 References of 2009 to 2015 <https://www.google-melange.com/archive/gsoc>
 
-## How many mentees did your org accept for 2024?
-11
+## How many mentees did your org accept for 2025?
+7
 
-## How many of your org's 2024 mentees have been active in your community in the past 60 days?
-9 - 12
+## How many of your org's 2025 mentees have been active in your community in the past 60 days?
+5
 
 ## For each year your organization has participated, counts of successful and total mentees:
-2024: 11/11 2023: 8/8 2022: 4/5 2021: 6/7 2020: 3/3 2018: 2/2 2017: 5/5 2016: 6/6 2014: 14/14 2013: 10/12 2012: 9/12 2011: 13/14 2009: 6/9 2008: n/n 2006: n/n
+2025: 7/7: 2024: 11/11 2023: 8/8 2022: 4/5 2021: 6/7 2020: 3/3 2018: 2/2 2017: 5/5 2016: 6/6 2014: 14/14 2013: 10/12 2012: 9/12 2011: 13/14 2009: 6/9 2008: n/n 2006: n/n
 
-## Is there an organization new to GSoC that you would like to refer to the program for 2025? Feel free to add a few words about why they'd be a good fit:
+## Is there an organization new to GSoC that you would like to refer to the program for 2026? Feel free to add a few words about why they'd be a good fit:
 Each year we advocate for people to get involved with mentoring in GSoC. A project that can be referred to is Bottles. Bottles is free and open source software that uses environments to help you easily manage and run Windows apps on Linux.
 
 
@@ -77,7 +77,7 @@ GPLv2 (or later)
 Operating Systems 
 
 ## # Organizational Technologies
-Python,Ruby, reactjs javascript, C/C++ Go
+Python,Ruby, reactjs javascript, C/C++ Go, Perl, Rust
 
 ## # Organization Topics 
 AIML, operating system developer tools, container kubernetes, security cryptography, systems management
@@ -86,18 +86,18 @@ AIML, operating system developer tools, container kubernetes, security cryptogra
 Operating Systems, software quality, developer tools, containers
 
 ## Ideas List - Enter the URL of your ideas List page:
-https://101.opensuse.org/
+https://github.com/openSUSE/mentoring/issues (Listed)
 
 ## Short Description
 The openSUSE project is a community effort to enhance and promote the use of Linux. openSUSE creates one of the world's best Linux distributions, as well as a variety of tools.
 
 ## Long Description
-The openSUSE Project is a worldwide effort that promotes the use of Linux, tools around it, and open source. The openSUSE community is made up of multiple contributing communities that collaborate as part of a global open-source network. The openSUSE community develops, builds and maintains many of the packages, tools and infrastructure for the distribution. The community works together in an open, transparent and friendly manner as part of the global Free and Open Source Software community. openSUSE creates one of the world's best Linux distributions, as well as a variety of tools, such as OBS, OpenQA, Kiwi, YaST, OSEM and Uyuni. Distributions include a rolling release (Tumbleweed), a stable annual release (Leap) and operating systems for edge, embedded, cloud and containers through MicroOS.
+The openSUSE Project is a worldwide effort that promotes the use of Linux, tools around it, and open source. The openSUSE community is made up of multiple contributing communities that collaborate as part of a global open-source network. The openSUSE community develops, builds and maintains many of the packages, tools and infrastructure for the distribution. The community works together in an open, transparent and friendly manner as part of the global Free and Open Source Software community. openSUSE creates one of the world's best Linux distributions, as well as a variety of technologies and tools, such as OBS, OpenQA, Rancher, Agama and Uyuni. Distributions include a rolling release (Tumbleweed), a stable annual release (Leap) and operating systems for edge, embedded, cloud and containers through MicroOS.
 
 The project is controlled by its community and relies on the contributions of individuals, working as testers, writers, translators, usability experts, artists and ambassadors or developers. The project embraces a wide variety of technology, people with different levels of expertise, speaking different languages and having different cultural backgrounds.
 
 # Application Instructions
-Mentees are encouraged to visit 101.opensuse.org. The website lists multiple projects for the organization. Mentees can view the description of the projects and contact the organization's mentors if contributors have questions or need more information regarding a project. This will help mentees when writing their proposals to participate in the Google Summer of Code. Most of the projects focus on enhancing features or optimizing a new feature. Mentees should be committed to finishing the project during the months GSoC. Mentees should be familiar with the programming language(s) used by the project. Mentees are expected to have regular contact with their mentor and should contact the organization's administrators if they have any concerns or questions with regard to the project, program or mentor(s).
+Mentees are encouraged to visit 101.opensuse.org and https://github.com/openSUSE/mentoring/issues to find a list of available projects. Mentees can view the description of the projects and contact the organization's mentors if contributors have questions or need more information regarding a project. This will help mentees when writing their proposals to participate in the Google Summer of Code. Most of the projects focus on enhancing features or optimizing a tools and technologies . Mentees should be committed to finishing the project during the months GSoC. Mentees should be familiar with the programming language(s) used by the project. Mentees are expected to have regular contact with their mentor and should contact the organization's administrators if they have any concerns or questions with regard to the project, program or mentor(s).
 
 ## Proposal Tags
 AI, Kubernetes, operating system, containers, quality software, build tools, rust, python, golang, devops
