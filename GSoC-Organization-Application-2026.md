@@ -113,7 +113,7 @@ https://en.opensuse.org/openSUSE:Mailing_lists
 opensuse-project@opensuse.org
 
 ## Twitter
-https://twitter.com/@opensuse
+https://x.com/@opensuse
 
 ## Blog
 https://news.opensuse.org/
