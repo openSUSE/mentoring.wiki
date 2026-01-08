@@ -3,7 +3,7 @@ Mentees must visit github.com/openSUSE/mentoring/issues and 101.opensuse.org for
 
 # Organization Application
 
-## Why does your org want to participate in Google Summer of Code? (1000 char)
+## Why does your org want to participate in Google Summer of Code? (1000 characters)
 We started openSUSE with the principles of free software as primary driver to give all people the freedom to run, copy, distribute, study, change and improve the software they use; the basic principles for Open-Source software. As a Linux distribution, we integrate, maintain and provide access to thousands of Open-Source software projects. A healthy and growing developer community is the key to our success. It is important for us to attract new people to participate in the openSUSE community. New people provide new perspectives and backgrounds; GSoC is an opportunity to gain these new perspectives and ideas. openSUSE is an ideal fit for GSoC because we offer projects in different areas of Open Source. Contributors are mentored by experienced hackers from one of the oldest and diverse Open-Source communities, which has proven structures, standards, methods, processes and infrastructure. We advertise GSoC and the ideas that are at the heart of it to our whole community, which not only consists of developers but also millions of users.
 
 # What does your organization consider to be a successful summer?
