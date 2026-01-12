@@ -112,7 +112,7 @@ https://en.opensuse.org/openSUSE:Mailing_lists
 ## Email
 opensuse-project@opensuse.org
 
-## Twitter
+## X
 https://x.com/@opensuse
 
 ## Blog
